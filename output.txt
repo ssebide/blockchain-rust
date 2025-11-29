@@ -1,0 +1,28 @@
+warning: type alias `BlockHash` is never used
+ --> src\lib.rs:1:6
+  |
+1 | type BlockHash = Vec<u8>;
+  |      ^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` on by default
+
+warning: `blockchain-rust` (lib) generated 1 warning
+warning: value assigned to `last_hash` is never read
+  --> src\main.rs:71:5
+   |
+71 |     last_hash = block.hash.clone();
+   |     ^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+   = note: `#[warn(unused_assignments)]` on by default
+
+warning: `blockchain-rust` (bin "blockchain") generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running `target\debug\blockchain.exe`
+Mined genesis block Block[0]: e07d34b822a785eee1c378090855eaa505d0c316137afe3ace878b6c768e0500 at: 1764397009393 with: 1 nonce: 244
+Mined block Block[1]: a62ccb393a075cbe20f1d87d7f0cd3d8ebc5e6ee71dfce082471a882b3000b00 at: 1764397009491 with: 2 nonce: 362
+
+thread 'main' panicked at src\main.rs:75:10:
+Failed to add block: InsufficientInputValue
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+error: process didn't exit successfully: `target\debug\blockchain.exe` (exit code: 101)
