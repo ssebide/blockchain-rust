@@ -18,7 +18,7 @@ A lightweight, educational blockchain implementation written in Rust. This proje
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/yourusername/blockchain-rust.git
+    git clone https://github.com/ssebide/blockchain-rust.git
     cd blockchain-rust
     ```
 
